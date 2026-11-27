@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  body * { visibility: hidden; }
+  #thermal-receipt, #thermal-receipt * { visibility: visible; }
+  #thermal-receipt {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 58mm;
+    padding: 4mm;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 11px;
+    color: #000;
+    background: #fff;
+  }
+  .no-print { display: none !important; }
+}
